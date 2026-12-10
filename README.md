@@ -53,4 +53,4 @@ across 2 groups with a variety of substitution mutations.
 **Both tests passed.**
 
 # Git hub repository
-https://github.com/mc2045/Project_2/edit/main/README.md
+https://github.com/mc2045/Project_2
