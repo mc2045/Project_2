@@ -1,32 +1,31 @@
-# Project 2 - Sequence-Analysis
-Gene sequencing analysis to identify gene differentiation
+# Project 2 - BAX expression and TP53 status in cancer
 
-## Purpose:
+## Purpose
 
-This project is three Colab notebooks that together analyse cancer patient data to determine if the BAX gene in LUSC responds to p53 loss. 
+These three Colab notebooks describe the LUSC patient cohort, test whether BAX expression differs between TP53-mutant and wild-type LUSC tumours, and repeat the comparison across 12 cancer types.
 
-### Notebook 01 — Clean the cohort, describe the patients
+### Notebook 01 - Clean the cohort, describe the patients
 File: Copy_of_01_cohort_table.ipynb
 
 This worksheet reads, cleans and describes patient data to enable to generate an accurate Table 1 for the research paper  
 
-### Notebook 02 — Does your gene respond to p53 loss?
+### Notebook 02 - Does your gene respond to p53 loss?
 File: Copy_of_02_p53_analysis.ipynb
 
-This worksheet produces a chart of BAX expression in LUSC across normal tissue, TP35 wild type tumours and TP53 mutant tumours. It also runs an analysis on the data to determine the means, p-value and significance of the results. 
+This notebook plots BAX expression in normal lung tissue, TP53 wild-type LUSC tumours and TP53-mutant LUSC tumours. It reports group medians, differences between medians, and p-values from two-sided Mann–Whitney U tests. 
 
-### Notebook 03 — Extension
-File: Copy_of_extension.ipynb
+### Notebook 03 - Extension
+File: Copy_of_03_extension.ipynb
 
-#### Option C — Does it hold in a different tissue?
+#### Option C - Does it hold in a different tissue?
 This notebook answers the question "Does the conclusion reached hold in a different tissue". 
 
 
 ## How to run the program:
 
-1. File -> Open Notebook in Colab 
-2. Runtime -> Run all
-3. The setup cells download the required data
+1. Open each notebook in Google Colab and check that your Sussex username is set in the setup cell.
+2. For Notebooks 01 and 02, run the setup cell, then run the remaining cells in order. The setup downloads the required data.
+3. For Notebook 03, run the setup cell, then run the Option C function and its two check cells in order. Skip Options A and B.
 
 ## Inputs and outputs:
 
@@ -43,14 +42,14 @@ This notebook answers the question "Does the conclusion reached hold in a differ
 
 ## Testing:
 
-Additional testing in Worksheet 2:
+**Notebook 02 - Supplied checks.** All 26 checks passed across the expression landscape, group comparisons, plot and combined analysis.
 
-**Returns every eligible cancer type:** Check that the returned cancer type codes the same as the expected codes
+Additional checks in Notebook 03 (Option C)
 
-**LUSC matches Notebook 02:** Check that the n_mut, n_wt, difference and p_value outputs are as expected
-across 2 groups with a variety of substitution mutations.
+**Returns every eligible cancer type.** Checks that the returned cancer codes match the expected set based on the minimum of 20 tumours with measured BAX expression in each TP53 group.
+**LUSC matches Notebook 02.** Checks that the TP53-mutant and wild-type group counts, median expression difference and p-value match the original LUSC comparison.
 
-**Both tests passed.**
+**Both checks passed with the practice cells skipped.**
 
 # Git hub repository
 https://github.com/mc2045/Project_2
